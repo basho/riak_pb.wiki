@@ -32,3 +32,6 @@ Examples:
 <tr><td>1.3.0</td><td>1.4.1.1</td><td>FALSE - client can send unknown messages to server (which result in errors)</td></tr>
 </table>
 
+### Branch discussions
+
+*  [NIF support for TsPutReq and TsQueryResp messages](wiki/mv-cpp-pb-timeseries1) - December 4, 2015
