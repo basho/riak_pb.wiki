@@ -32,3 +32,10 @@ A rebar build does not use the Makefile directly.  The pre-compile hook will let
 
 Similarly the post-deps hook will activate and retrieve the riak_kv_ts repository if the .gitmodules lists it.
 
+### riak_pb_codec.erl
+
+The new init()/0 function contains standard steps to potentially load a parallel NIF for this .erl file.
+
+encode_tsputreq() contains the same steps that would have happened in a pure Erlang implementation.  These steps still occur if the NIF is not included with the product.  However, the equivalent to encode_tsputreq() within the C++ NIF is called INSTEAD if the NIF loads correctly via the init()/0 function.
+
+Similarly decode_tsqueryresp() exists to let the NIF overlay only the decode of a TsQueryResp message.
