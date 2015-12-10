@@ -1,5 +1,3 @@
-# Python PB Release Instructions
-
 Currently Python has its own version of `riak_pb` which lives out in PyPI:
 * [Python 2](https://pypi.python.org/pypi/riak_pb)
 * [Python 3](https://pypi.python.org/pypi/python3_riak_pb)
