@@ -29,4 +29,4 @@ Remove?	| Type | Py Version | Comment | Download | Size | MD5 digest
 
 Each project also includes two eggs and a source tar file shown above.  It's always good to test by pulling down a new version from PyPI just to be sure.
 
-** NOTE **: You can create a release in PyPI once and only once.  If you screw it up, you'll need to tag a new version and start over.  There is no overwriting of old versions.  You have been warned.
+**NOTE** : You can create a release in PyPI once and only once.  If you screw it up, you'll need to tag a new version and start over.  There is no overwriting of old versions.  You have been warned.
