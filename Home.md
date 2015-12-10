@@ -42,6 +42,7 @@ Examples:
 To tag a release with PGP you can use something similar to
 ```
 git tag --sign -a 2.1.1.0 -m "Release 2.1.1.0" --local-user CC8E4844
+git push origin 2.1.1.0
 ```
 
 * [Python PB Release Instructions](Python-PB-Release-Instructions)
