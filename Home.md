@@ -6,6 +6,7 @@ This library is a central place for the specification of messages and protocol p
 * Erlang helper modules for encoding and decoding messages, in `src/*.erl`
 * Java code/package generation via Maven
 * Python code/package generation via `setuptools` (requires `protoc` to be present)
+* C header file generation
 
 ## Branching, tagging, and release strategy
 
@@ -35,3 +36,7 @@ Examples:
 ### Branch discussions
 
 *  [NIF support for TsPutReq and TsQueryResp messages](wiki/mv-cpp-pb-timeseries1) - December 4, 2015
+
+### Releases
+
+* [Python PB Release Instructions](PythonReleaseInstructions)
