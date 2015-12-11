@@ -17,6 +17,11 @@ For each version you'll need to build a new version-specific egg distribution.  
 * `python3.3`
 * `python3.4`
 
+Each of these versions must have these packages installed already:
+* `six`
+* `protobuf` (Python 2)
+* `python3_protobuf` (Python 3)
+
 For Python 2.x the release is done with the `make python_release` command and for Python 3.x use `make python3_release`.  It is best to have a squeaky clean clone before releasing because the setuptools build dependencies are brittle and things might not go as well as planned.
 
 Once the files have been uploaded, do a sanity check on PyPI.  You should see something like this for each project:
