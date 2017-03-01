@@ -16,7 +16,7 @@ We recognize that the protocol specification is a linchpin a number of projects,
 
 The version number of `riak_pb` will track the major/minor/patch version of Riak for which the messages are valid. Projects that depend on `riak_pb` should use tags, release packages, or version branches wherever possible. To facilitate forward movement of Riak development while maintaining stability of the protocol, an additional "tiny" version will be appended when new features are merged into the mainline for an upcoming release. For example, if new feature development is beginning for Riak 2.2 and protocol messages are needed, the first protocol feature that lands would cause the version to increment to "2.2.0.1". Subsequent features will increment to "2.2.0.2", "2.2.0.3", and so on.
 
-As of `riak_pb` `2.3.0`, the four-digit version is deprecated in favor of a semver-compatible scheme where the last digit will be appended with a dash. Example: `2.3.0-1`
+As of `riak_pb` `2.3.0`, the four-digit version is deprecated in favor of a semver-compatible scheme. Please see the [compatibility document][compatibility] for information on which post-`2.3.0` `riak_pb` versions are compatible with which Riak version.
 
 This means that once the new messages and helpers pass code-review, the branches that implement the new feature can depend on that tag. During development, it might be sufficient to float on the `2.6` branch; more discussion here is needed. A final release may depend on a version that has a high "tiny" increment, but should always be pinned to a tag that exactly matches the major/minor of the release.
 
@@ -39,8 +39,4 @@ Examples:
 
 ### Releases
 
-To tag a release with PGP you can use something similar to
-```
-git tag --sign -a 2.1.1.0 -m "Release 2.1.1.0" --local-user CC8E4844
-git push origin 2.1.1.0
-```
+Please use the `release` target to publish a release.
